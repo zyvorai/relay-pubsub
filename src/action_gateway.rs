@@ -223,7 +223,10 @@ mod tests {
                 .header("idempotency-key", "k")
                 .body(Body::from(r#"{"command":"pump.start"}"#))
                 .unwrap();
-            assert_eq!(app.clone().oneshot(req).await.unwrap().status(), StatusCode::OK);
+            assert_eq!(
+                app.clone().oneshot(req).await.unwrap().status(),
+                StatusCode::OK
+            );
         }
         let pulled = backend.pull(sub, 10).await.unwrap();
         assert_eq!(pulled.len(), 1);
