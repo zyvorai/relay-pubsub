@@ -2,6 +2,8 @@
 
 <img src="docs/assets/hero.svg" width="100%" alt="relay-pubsub: Google Pub/Sub APIs in, Relay events out. A compatibility gateway over gRPC and REST.">
 
+<p align="center"><b>Keep your Pub/Sub client code; point it at your own Relay.</b></p>
+
 [![CI](https://github.com/zyvorai/relay-pubsub/actions/workflows/ci.yml/badge.svg)](https://github.com/zyvorai/relay-pubsub/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/zyvorai/relay-pubsub?label=release&color=0071e3)](https://github.com/zyvorai/relay-pubsub/releases)
 [![License: Zyvor Production Licence v2.0](https://img.shields.io/badge/license-Zyvor_Production_Licence_v2.0-0071e3)](LICENSE)
@@ -37,15 +39,58 @@ To forward to a real Relay, set `RELAY_BACKEND=relay-events` with `RELAY_BASE_UR
 
 ## What you get
 
-| Feature | What it does |
-|---|---|
-| **Pub/Sub gRPC and REST** | Publisher, Subscriber and SchemaService, with snapshots, seek, push and an IAM subset. [Doc](docs/OVERVIEW.md#whats-implemented) |
-| **Delivery semantics** | ACK and NACK, dead-letter after max attempts, ordering keys and exactly-once ack leases. |
-| **Filters and schemas** | Attribute filters, publish-time JSON schema checks, dedup and CloudEvents attributes. [Doc](docs/FILTERS.md) |
-| **Built-in TLS** | gRPC and REST are TLS-only, with a self-signed certificate generated on first start. |
-| **Backends** | `memory` and `relay-events`; `http` is legacy and `grpc` is a stub. [Doc](docs/OVERVIEW.md#backends) |
-| **Ops console** | Incoming, Outgoing, Stored, Configure and Logs views, on port `8082` in the Helm chart. |
-| **Where it runs** | systemd, Kubernetes or k3s (Helm), and Docker. [Doc](docs/DEPLOYMENT.md) |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Pub/Sub gRPC and REST**<br>
+Publisher, Subscriber and SchemaService, with snapshots, seek, push and an IAM subset. [Doc](docs/OVERVIEW.md#whats-implemented)
+
+</td>
+<td width="50%" valign="top">
+
+**Delivery semantics**<br>
+ACK and NACK, dead-letter after max attempts, ordering keys and exactly-once ack leases.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Filters and schemas**<br>
+Attribute filters, publish-time JSON schema checks, dedup and CloudEvents attributes. [Doc](docs/FILTERS.md)
+
+</td>
+<td width="50%" valign="top">
+
+**Built-in TLS**<br>
+gRPC and REST are TLS-only, with a self-signed certificate generated on first start.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Backends**<br>
+`memory` and `relay-events`; `http` is legacy and `grpc` is a stub. [Doc](docs/OVERVIEW.md#backends)
+
+</td>
+<td width="50%" valign="top">
+
+**Ops console**<br>
+Incoming, Outgoing, Stored, Configure and Logs views, on port `8082` in the Helm chart.
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+**Where it runs**<br>
+systemd, Kubernetes or k3s (Helm), and Docker. [Doc](docs/DEPLOYMENT.md)
+
+</td>
+</tr>
+</table>
 
 ## Documentation
 
