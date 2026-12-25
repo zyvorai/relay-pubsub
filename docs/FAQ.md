@@ -50,15 +50,12 @@ broker; it's a narrow compatibility shim for one specific API shape
 
 ## Production readiness
 
-**Is this production-ready?** Current release is v0.4.0. Read the
-README's "Production boundary" section carefully: it "targets Google
-Pub/Sub compatibility through v0.3... Multi-replica durable cursors still
-belong in Relay core" — meaning HA/durability beyond a single gateway
-replica isn't a property of relay-pubsub itself yet.
+**Is this production-ready?** See [Architecture, compatibility roadmap](ARCHITECTURE.md#compatibility-roadmap):
+multi-replica durable cursors still belong in Relay core, so HA and durability
+beyond a single gateway replica are not a property of relay-pubsub itself yet.
 
 **Is TLS required?** Yes — the gateway is TLS-only, with a self-signed
-certificate generated automatically if none is configured. See the
-README's "TLS — no reverse proxy needed" section.
+certificate generated automatically if none is configured. See [TLS](OVERVIEW.md#tls).
 
 ## Integration
 
