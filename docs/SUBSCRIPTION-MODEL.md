@@ -1,6 +1,6 @@
 # relay-pubsub: support subscriptions
 
-relay-pubsub is source-available software under the Zyvor Production Licence v2.0. A 30-day trial is available on request from sales@zyvor.dev (a paid evaluation Order at no charge); production and any other use needs a paid Order under the Zyvor Production Licence v2.0. ([pricing](https://zyvor.dev/pricing))
+relay-pubsub is source-available software under the Zyvor Production Licence v2.0. Under the [Free Use Addendum](https://github.com/zyvorai/relay-pubsub/blob/main/FREE-USE-ADDENDUM.md), evaluation is free for 60 days on any number of nodes (no production use), and use on up to 3 nodes for your own internal operations, production included, is free; beyond that a paid Order is needed
 
 Teams that want supported releases and defined response targets can buy an annual **support subscription** from Zyvor.
 
@@ -27,7 +27,7 @@ Volume ladder on per-node list prices: 256-499 nodes -10%, 500-999 -15%, 1,000+ 
 
 Prices: INR incl. 18% GST in India; US dollars excl. tax elsewhere (VAT, GST or sales tax added where applicable). Pay online by UPI, card or netbanking where a buy page exists; international cards work (charged in rupees); or request a US-dollar invoice by bank transfer. Custom pricing: contact [sales@zyvor.dev](mailto:sales@zyvor.dev).
 
-Buy / get a quote: <https://zyvor.dev/buy>. A 30-day PoC is available at [zyvor.dev/poc](https://zyvor.dev/poc).
+Buy / get a quote: <https://zyvor.dev/buy>. A 60-day evaluation is available at [zyvor.dev/poc](https://zyvor.dev/poc).
 
 ## Terms
 
