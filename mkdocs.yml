@@ -43,6 +43,7 @@ markdown_extensions:
   - toc: {permalink: true}
 nav:
   - Home: README.md
+  - Overview: OVERVIEW.md
   - Getting started: GETTING_STARTED.md
   - Installation: INSTALL.md
   - Testing: TESTING.md
