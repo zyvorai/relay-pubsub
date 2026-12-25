@@ -201,7 +201,10 @@ mod tests {
             buf.push(Level::INFO, "t", format!("m{i}"));
         }
         let first = buf.since(0, 3);
-        assert_eq!(first.iter().map(|e| e.id).collect::<Vec<_>>(), vec![1, 2, 3]);
+        assert_eq!(
+            first.iter().map(|e| e.id).collect::<Vec<_>>(),
+            vec![1, 2, 3]
+        );
         let next = buf.since(first.last().unwrap().id, 3);
         assert_eq!(next.iter().map(|e| e.id).collect::<Vec<_>>(), vec![4, 5, 6]);
     }
