@@ -20,7 +20,7 @@ jobs:
     permissions:
       contents: read
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Deploy relay-pubsub to local k3s
         run: bash deploy/scripts/deploy-k3s.sh
       - name: Run E2E smoke test
