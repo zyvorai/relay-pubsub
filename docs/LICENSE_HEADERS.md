@@ -13,7 +13,7 @@ All **source files** in this repository carry SPDX metadata (`LicenseRef-Zyvor-P
 ## Required header
 
 ```text
-Copyright 2026 Zyvor AI Labs · https://zyvor.dev
+Copyright 2027 Zyvor AI Labs · https://zyvor.dev
 SPDX-License-Identifier: LicenseRef-Zyvor-Production-2.0
 ```
 
